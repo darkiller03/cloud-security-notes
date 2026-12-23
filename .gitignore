@@ -1,0 +1,5 @@
+*.csv
+.aws/
+*.pem
+*.tfstate*
+.terraform/
